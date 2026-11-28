@@ -70,15 +70,19 @@ def write_analogy_file(path, questions):
                 f.write(" ".join(q) + "\n")
 
 
-def analogy_eval(kv, questions, path):
+def analogy_eval(kv, questions, path, restrict_vocab=None):
+    """3CosAdd. restrict_vocab=N: chỉ xét N từ phổ biến nhất (cả câu hỏi lẫn ứng viên) để các mô hình có
+    kích thước từ vựng khác nhau (word2vec 78k vs SVD/GloVe 30k) được so sánh CÔNG BẰNG."""
+    R = len(kv.key_to_index) if not restrict_vocab else min(restrict_vocab, len(kv.key_to_index))
     n_total = sum(len(v) for v in questions.values())
-    cov = {s: sum(all(w in kv.key_to_index for w in q) for q in qs) for s, qs in questions.items()}
+    cov = {s: sum(all(kv.key_to_index.get(w, 10**9) < R for w in q) for q in qs) for s, qs in questions.items()}
     n_cov = sum(cov.values())
-    res = {"analogy_acc": float("nan"), "analogy_covered": n_cov, "analogy_total": n_total, "per_section": {}}
+    res = {"analogy_acc": float("nan"), "analogy_covered": n_cov, "analogy_total": n_total, "per_section": {},
+           "analogy_vocab_used": R}
     if n_cov == 0:
         return res
     # case_insensitive=False vì khoá từ vựng và câu hỏi đều đã là chữ thường
-    score, sections = kv.evaluate_word_analogies(str(path), restrict_vocab=len(kv.key_to_index),
+    score, sections = kv.evaluate_word_analogies(str(path), restrict_vocab=R,
                                                  case_insensitive=False, dummy4unknown=False)
     res["analogy_acc"] = float(score)
     for s in sections:
@@ -138,6 +142,8 @@ def plot_groups(kv, name):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no_viz", action="store_true")
+    ap.add_argument("--restrict_vocab", type=int, default=30000,
+                    help="chỉ xét N từ phổ biến nhất khi tính analogy (mặc định 30000 = cỡ từ vựng của SVD/GloVe)")
     ap.add_argument("--models", nargs="*", default=None, help="tên mô hình cần đánh giá (mặc định: tất cả *.kv)")
     args = ap.parse_args()
 
@@ -151,7 +157,7 @@ def main():
             continue
         kv = KeyedVectors.load(str(p))
         with Timer() as t:
-            res = analogy_eval(kv, questions, apath)
+            res = analogy_eval(kv, questions, apath, args.restrict_vocab)
             found, md = neighbors_table(kv, SAMPLE_WORDS)
             (config.TABLE_DIR / f"neighbors_{name}.md").write_text(md, encoding="utf-8")
             if not args.no_viz:
@@ -160,7 +166,8 @@ def main():
         res["vocab_size"] = len(kv.key_to_index)
         if found < 15:
             print(f"[CẢNH BÁO] {name}: chỉ {found} từ mẫu có trong từ vựng (<15). Hãy sửa SAMPLE_WORDS.")
-        log_run("intrinsic", name, 0, {"analogy_questions": sum(len(v) for v in questions.values())}, res, t.dt)
+        log_run("intrinsic", name, 0, {"analogy_questions": sum(len(v) for v in questions.values()),
+                                       "restrict_vocab": args.restrict_vocab}, res, t.dt)
         print(f"[{name}] analogy_acc={res['analogy_acc']:.3f} "
               f"covered={res['analogy_covered']}/{res['analogy_total']} sample_found={found}")
 
