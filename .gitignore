@@ -10,7 +10,6 @@ __pycache__/
 /data/
 /models/
 /results/
-/notebooks/output/
 *.kv
 *.pt
 *.pth

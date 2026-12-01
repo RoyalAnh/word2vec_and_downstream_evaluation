@@ -1,0 +1,33 @@
+| từ | 8 láng giềng gần nhất |
+|---|---|
+| học_sinh | sinh_viên, giáo_viên, học_viên, nữ_sinh, trung_học, trường, tiểu_học, nhà_trường |
+| sinh_viên | học_sinh, giáo_viên, trường_học, lớp_học, nhà_trường, giảng_viên, học_viên, trường |
+| giáo_viên | giảng_viên, thầy_giáo, học_sinh, nhà_trường, hiệu_trưởng, học_viên, sinh_viên, cô_giáo |
+| bác_sĩ | y_tá, bệnh_viện, thầy_thuốc, nguyễn_huy_phan, chuyên_khoa, thú_y, luật_sư, giáo_viên |
+| bệnh_viện | phòng_khám, cấp_cứu, bác_sĩ, nhà_tù, đa_khoa, khám, trường_học, chuyên_khoa |
+| trường_học | lớp_học, giảng_dạy, sinh_viên, giáo_viên, ký_túc_xá, phòng_khám, khuôn_viên, trường |
+| đại_học | cao_đẳng, đh, harvard, cao_học, thạc_sĩ, cử_nhân, college_london, rmit |
+| hà_nội | hcm, hồ_chí_minh, sài_gòn, đà_nẵng, tphcm, hải_phòng, huế, cần_thơ |
+| việt_nam | trung_quốc, hà_nội, công_tác, trung_hoa, lào, việt, nhật_bản, hàn_quốc |
+| bóng_đá | bóng_chuyền, futsal, đội_tuyển, tuyển_thủ, nhà_nghề, liên_đoàn, giải_đấu, quần_vợt |
+| âm_nhạc | phong_cách_âm_nhạc, nhạc, vũ_đạo, pop, nghệ_sĩ, giai_điệu, hòa_âm, ca_hát |
+| máy_tính | điện_thoại_di_động, ứng_dụng, phần_mềm, thiết_bị, phần_cứng, bàn_phím, di_động, tích_hợp |
+| internet | trang_web, trực_tuyến, mạng, facebook, spotify, máy_chủ, web, app_store |
+| ngân_hàng | tập_đoàn, công_ty, tư_nhân, doanh_nghiệp, cổ_phần, cổ_đông, bất_động_sản, giao_dịch |
+| tiền | nợ, lãi, vay, khoản, thuế, tiền_bạc, phí, trợ_cấp |
+| xe_máy | xe_hơi, taxi, xe_tải, mô_tô, ô_tô, xe_đạp, xe, tài_xế |
+| ô_tô | xe_máy, xe, xe_hơi, lốp, xe_đạp, đầu_máy, xe_tải, máy_kéo |
+| cơm | cháo, chiên, xôi, luộc, ớt, gừng, xào, hấp |
+| phở | cháo, bún, mỳ, lẩu, gỏi, tráng_miệng, rán, xôi |
+| mùa_xuân | volleyball, stal, présentation, khimik, vall, edustus, danh_tùng, lee_geung |
+| tình_yêu | tình_cảm, tâm_hồn, tuổi_thơ, trái_tim, hạnh_phúc, cảm_xúc, cuộc_sống, lãng_mạn |
+| chiến_tranh | nội_chiến, thế_chiến, xung_đột, cuộc_chiến, xâm_lược, chiến_tranh_lạnh, cách_mạng, kháng_chiến |
+| hòa_bình | đồng_khởi, ninh_bình, hạ_long, hải_phòng, bình_phước, cần_thơ, điện_biên, hội_thanh_niên |
+| kinh_tế | nông_nghiệp, tài_chính, hội_nhập, chính_sách, thương_mại, xã_hội, đối_ngoại, bền_vững |
+| chính_phủ | chính_quyền, nhà_nước, liên_bang, chính_sách, hiến_pháp, nghị_viện, quốc_hội, eu |
+| thầy | học_trò, đệ_tử, cô_giáo, thầy_giáo, môn_phái, giáo_viên, võ_sư, võ_công |
+| bố | cha, anh_trai, mẹ, em_gái, dì, vợ, chị_gái, em_trai |
+| mẹ | cha, cha_mẹ, em_gái, vợ, chồng, con_gái, em_trai, dì |
+| vua | quốc_vương, pharaon, nhà_vua, hoàng_đế, pharaoh, hoàng_thân, hoàng_tử, chư_hầu |
+| sông | suối, thượng_nguồn, đê, cửa_sông, đồng_bằng, hồ, hạ_lưu, hoàng_hà |
+| biển | vùng_biển, biển_ngà, cửa_sông, vũng, đất_liền, đầm_phá, sông, san_hô |

@@ -1,0 +1,33 @@
+| từ | 8 láng giềng gần nhất |
+|---|---|
+| học_sinh | sinh_viên, nữ_sinh, giáo_viên, mẫu_giáo, phụ_huynh, học_viên, nội_trú, tiểu_học |
+| sinh_viên | học_sinh, giảng_viên, tình_nguyện_viên, giáo_viên, nữ_sinh, cđ, phụ_huynh, lớp_học |
+| giáo_viên | giảng_viên, thầy_giáo, học_sinh, cô_giáo, sinh_viên, trợ_giảng, gia_sư, nghiên_cứu_sinh |
+| bác_sĩ | chuyên_khoa, thú_y, nhi_khoa, thầy_thuốc, khoa_ngoại, iannis, da_liễu, y_tá |
+| bệnh_viện | đa_khoa, phụ_sản, phòng_khám, bệnh_xá, cấp_cứu, việt_đức, chuyên_khoa, rigshospitalet |
+| trường_học | nhà_trẻ, ký_túc_xá, lớp_học, giảng_đường, công_sở, bệnh_xá, nhà_sách, điều_dưỡng |
+| đại_học | cao_đẳng, trường, đh, cựu_sinh_viên, sư_phạm, phân_khoa, chuyên_ngành, cao_học |
+| hà_nội | hồ_chí_minh, hcm, hải_phòng, đà_nẵng, nam_định, cần_thơ, tp, sài_gòn |
+| việt_nam | trung_quốc, thái_lan, lào, campuchia, nam_giới_thiệu, hà_nội, chdcnd, chxhcn |
+| bóng_đá | futsal, bóng_chuyền, bóng_rổ, danh_thủ, bóng_ném, đội_tuyển, lạc_bộ, u17 |
+| âm_nhạc | thể_nghiệm, nhạc, phong_cách_âm_nhạc, vũ_đạo, khí_nhạc, hip_hop, hanggai, trần_thu_hà |
+| máy_tính | phần_mềm, ứng_dụng, thiết_bị, điện_thoại_di_động, phần_cứng, pda, bo_mạch_chủ, openwrt |
+| internet | yahoo, p2p, torrent, wordpress, reddit, băng_thông_rộng, google_play, app_store |
+| ngân_hàng | tmcp, tập_đoàn, ngân_hàng_đầu_tư, trustbank, doanh_nghiệp, vncb, oceanbank, nhà_đất |
+| tiền | tạm_ứng, lãi, cổ_tức, dành_dụm, thế_chấp, trả_góp, tín_chấp, chi_trả |
+| xe_máy | gắn_máy, đầu_máy, taxi, xe_hơi, mô_tô, môtô, xe_tải, xe |
+| ô_tô | xe_máy, xe_hơi, xe_đạp, xe, ôtô, kart, xe_tải, jaguar |
+| cơm | cháo, xôi, phở, lẩu, bún, nhừ, xào, bánh_mì |
+| phở | bún, thuốc_bắc, cháo, lứt, muỗng, mỳ, shabu, rán |
+| mùa_xuân | lowestoft_town, mattersburg, folkestone, jeunesse_hautcharage, winners_cup, amateur_cup, st_johnstone, thất_tinh_kiếm |
+| tình_yêu | thầm_kín, tình_cảm, lứa_đôi, tay_ba, tâm_tư, cháy_bỏng, bất_diệt, ước_vọng |
+| chiến_tranh | thế_chiến, cuộc_chiến_tranh, nội_chiến, cuộc_chiến, trăm_năm, xung_đột, yom_kippur, thập_tự_chinh |
+| hòa_bình | đồng_khởi, ninh_bình, sơn_la, việt_xô, hạ_long, trảng_bom, điện_biên, hải_hà |
+| kinh_tế | nông_nghiệp, tài_chính, vật_giá, xã_hội, ngoại_thương, hành_chính_quốc_gia, tự_do_hóa, địa_chính_trị |
+| chính_phủ | chính_quyền, thủ_tướng, sukarno, nhà_nước, mahathir_mohamad, bundestag, hội_quốc_liên, liên_bang |
+| thầy | học_trò, thầy_giáo, đệ_tử, cô_giáo, môn_phái, bar_yochai, văn_thơ, nishijima |
+| bố | cha, mẹ, anh_trai, rể, nandini, hak, mẹ_kế, shiv |
+| mẹ | cha, em_gái, vợ, chị_gái, chồng, dượng, anh_trai, dì |
+| vua | quốc_vương, prajadhipok, rama, kiến_phúc, khasekhemwy, vương_hậu, pharaon, alaungpaya |
+| sông | thượng_nguồn, mê_kông, lưu_vực, hạ_lưu, đồng_bằng, thu_bồn, cửa_sông, mekong |
+| biển | bờ, adriatic, vùng_biển, vùng_ven, aral, coromandel, hải_phận, wadden |
