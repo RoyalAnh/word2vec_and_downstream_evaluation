@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-# Trên Kaggle nên đặt: BTL_WORK=/kaggle/working/work
+# Có thể đặt BTL_WORK để lưu dữ liệu và kết quả ở vị trí khác (ví dụ thư mục Drive trên Colab).
 WORK = Path(os.environ.get("BTL_WORK", ROOT / "work"))
 DATA_DIR = WORK / "data"
 MODEL_DIR = WORK / "models"

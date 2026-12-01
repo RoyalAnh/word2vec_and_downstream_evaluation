@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 export PYTHONHASHSEED=0
 export BTL_WORK="${BTL_WORK:-$(pwd)/work}"
-N_ARTICLES="${N_ARTICLES:-30000}"        # số bài Wikipedia (giảm nếu tách từ quá lâu)
+N_ARTICLES="${N_ARTICLES:-20000}"        # khớp cấu hình của lượt chạy Colab đã lưu
 VSFC_DIR="${VSFC_DIR:-}"                  # thư mục UIT-VSFC cục bộ (để trống = tải qua Hugging Face)
 NEURAL_KV="${NEURAL_KV:-w2v_sg_w3_d300}" # mô hình dùng khởi tạo cho CNN/LSTM
 ABL_CFG="${ABL_CFG:-sg_w3_d300}"         # cấu hình w2v dùng cho ablation ngữ liệu
@@ -20,4 +20,7 @@ done
 python src/corpus_ablation.py --cfg "$ABL_CFG" --task sentiment
 python src/bias_analysis.py
 python src/aggregate.py --task sentiment
-python src/aggregate.py --task topic || true
+python src/aggregate.py --task topic
+python src/error_analysis.py --task sentiment --model tfidf
+python src/error_analysis.py --task sentiment --model phobert
+python src/error_analysis.py --task sentiment --analyze
